@@ -66,48 +66,6 @@ The application contains five predefined demo accounts.
 
 The application validates transaction amounts before processing deposits and withdrawals.
 
-## 📂 Project Structure
-
-```text
-ATM_Simulator/
-│
-├── ATM_Simulator.py
-│
-└── README.md
-```
-
-## 🚀 Installation and Setup
-
-Follow these steps to run the project on your computer.
-
-### 1. Install Python
-
-Download and install Python 3 from:
-
-[https://www.python.org/downloads/](https://www.python.org/downloads/)
-
-### 2. Clone the Repository
-
-Open your terminal or command prompt and execute:
-
-```bash
-git clone https://github.com/sumit-kumar08/ATM_Simulator.git
-```
-
-### 3. Open the Project Folder
-
-```bash
-cd ATM_Simulator
-```
-
-### 4. Run the Application
-
-```bash
-python ATM_Simulator.py
-```
-
-**Note:** Tkinter is generally included with standard Python installations. No additional third-party packages are required for this project.
-
 ## 🖥️ Application Operations
 
 The ATM Simulator provides the following operations:
@@ -186,12 +144,5 @@ Through this project, we gained practical experience in:
 
 This project is developed for educational and academic purposes.
 
----
-
-\<p align="center">
-&#x20; \*\*🏧 IIT Patna ATM Simulator\*\*
-&#x20; \<br>
-&#x20; \<i>Developed using Python and Tkinter\</i>
-&#x20; \<br>\<br>
-&#x20; ⭐ Thank you for visiting this repository!
-\</p>
+Developed using Python and Tkinter
+⭐ Thank you for visiting this repository
