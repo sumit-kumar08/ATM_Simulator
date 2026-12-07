@@ -1,10 +1,4 @@
-# 🏧 IIT Patna ATM Simulator
-
-\<p align="center">   \<b>A GUI-Based ATM Simulation System Using Python and Tkinter\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/GUI-Tkinter-orange](https://img.shields.io/badge/GUI-Tkinter-orange)" alt="Tkinter">   \<img src="[https://img.shields.io/badge/Project-Completed-success](https://img.shields.io/badge/Project-Completed-success)" alt="Completed">   \<img src="[https://img.shields.io/badge/Storage-In--Memory-lightgrey](https://img.shields.io/badge/Storage-In--Memory-lightgrey)" alt="In-Memory"> \</p>
-
----
+# 🏧 IIT Patna ATM Simululator
 
 ## 📌 Project Overview
 
